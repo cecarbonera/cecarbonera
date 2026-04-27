@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey, I'm Carlos Eduardo Carbonera, Brazil, Porto Alegre - R/S. 👋
 
-<!--
-**cecarbonera/cecarbonera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer | OpenAI | LangChain | RAG | LLM| Data Engineering | Scalable Systems | Python | Qdrant | .NET | Microservices | PhD Candidate**
+---
 
-Here are some ideas to get you started:
+### 🚀 What I Ship
+- **Agentic systems in production** — multi-agent orchestration, tool calling, observability.
+- **LLMOps at scale** — evals, agentic RAG, cost/latency budgets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏆 Highlighted Work
+* In development.
+
+---
+
+### 🛠 Tech Stack
+| Category | Tools |
+| :--- | :--- |
+| **AI/LLM** | OpenAI,LangChain, Databricks |
+| **Backend** | C#, Node.js, Python |
+| **Vector Database** | PostgreSQL (pgvector), Qdrant |
+| **NoSQL Database** | MongoDB, MariaDB |
+| **SQL Database** | MS SQL Server, Oracle 21C, PostgreSQL, IBM DB2, MySQL |
+
+---
+
+---
+
+### 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-eduardo-carbonera)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=cecarbonera&show_icons=true&theme=transparent" alt="Carbonera's GitHub stats" />
+</p>
