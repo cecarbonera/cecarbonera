@@ -6,7 +6,7 @@
 ### 🚀 What I Ship
 - **Agentic systems in production** — multi-agent orchestration, tool calling, observability.
 - **LLMOps at scale** — evals, agentic RAG, cost/latency budgets.
-
+- **Software Development** — Microservices, FrontEnd (ReactJs), JavaScript, Backend .
 ---
 
 ### 🏆 Highlighted Work
