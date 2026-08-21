@@ -18,8 +18,8 @@
 | Category | Tools |
 | :--- | :--- |
 | **AI/LLM** | OpenAI,LangChain, Databricks |
-| **Backend** | C#, Node.js, Python |
-| **Vector Database** | PostgreSQL (pgvector), Qdrant |
+| **Backend** | C#, Node.js, Python, ReactJs. Typescript |
+| **Vector Database** | Neo4j Aura, Qdrant |
 | **NoSQL Database** | MongoDB, MariaDB |
 | **SQL Database** | MS SQL Server, Oracle 21C, PostgreSQL, IBM DB2, MySQL |
 
