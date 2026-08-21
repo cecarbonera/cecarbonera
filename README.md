@@ -1,6 +1,6 @@
 # Hey, I'm Carlos Eduardo Carbonera, Brazil, Porto Alegre - R/S. 👋
 
-**AI Developer | OpenAI | LangChain | RAG | LLM| Data Engineering | Scalable Systems | Python | Qdrant | .NET | Microservices | PhD Candidate**
+**AI Developer | LangChain | RAG / GraphRAG | LLM| Data Engineering | Scalable Systems | Python | Qdrant/Neo4j Aura | .NET | Microservices | PhD Candidate**
 ---
 
 ### 🚀 What I Ship
